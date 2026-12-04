@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img">
+  <title>tubu | presence</title>
+  <rect width="100" height="100" rx="18" fill="#151715" />
+  <g fill="#c4f26a">
+    <path d="M14 58h72v5a13 13 0 0 1-13 13H27a13 13 0 0 1-13-13z" />
+    <path d="M25 50V36q0-18 18-18h7v32z M58 50V38q0-10 10-10h7v22z" />
+  </g>
+</svg>
